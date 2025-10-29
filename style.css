@@ -1,0 +1,120 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.header {
+  background: linear-gradient(135deg, #4c6ef5, #5f3dc4);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-weight: 300;
+  font-size: 1.1rem;
+}
+
+
+.blog-container {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+
+.blog-post {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.8rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+.post-title {
+  color: #4c6ef5;
+  font-size: 1.6rem;
+  margin-bottom: 0.4rem;
+}
+
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.8rem;
+}
+
+.post-meta span {
+  color: #4c6ef5;
+  font-weight: 500;
+}
+
+
+.post-summary {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+
+.read-more {
+  text-decoration: none;
+  color: #4c6ef5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  color: #364fc7;
+  text-decoration: underline;
+}
+
+
+.footer {
+  background-color: #4c6ef5;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .blog-post {
+    padding: 1.2rem;
+  }
+
+  .post-title {
+    font-size: 1.3rem;
+  }
+}
